@@ -11,6 +11,9 @@
 - Skills CLI docs (basic usage, telemetry): https://skills.sh/docs/cli
 - Skills "Find Skills" SKILL.md (installed by skills.sh)
 
+## Credits
+- This plugin is built around the Skills CLI and ecosystem from skills.sh.
+
 ## Goals
 - Add an in-TUI command surface for skill management (install, uninstall, list).
 - Respect OpenCode skill locations and naming rules.
