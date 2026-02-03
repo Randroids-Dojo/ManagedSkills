@@ -1,4 +1,4 @@
-# Managed Skills
+# Manage Skills
 
 Wizard-driven skill management for OpenCode using modal question flows (no ANSI prompts).
 
